@@ -20,7 +20,7 @@
 | Domain | Repository | Core Focus & Deliverables | Current Tier |
 | :--- | :--- | :--- | :---: |
 | 🛡️ **DFIR & Malware Sandboxing** | [**`fast-forensic-triage-extractor`**](https://github.com/deavers/fast-forensic-triage-extractor) | Cross-platform C++20 live-response triage, Linux `/proc` state diffing, ELF Shannon entropy, KVM sandbox telemetry | 🔵 **Lv. 35 Hunter** |
-| ⚙️ **Reverse Engineering & Binaries** | [**`lowlevel-re-and-exploitation`**](https://github.com/deavers/lowlevel-re-and-exploitation) | x86_64/ARM assembly, ELF/PE internals, memory scanning, `LD_PRELOAD` hooking, custom packers, `AFL++` fuzzing | 🔵 **Lv. 28 Specialist** |
+| ⚙️ **Reverse Engineering & Game Hacking** | [**`re-dojo`**](https://github.com/deavers/re-dojo) ([Web](https://deavers.github.io/re-dojo/)) & [**`lowlevel-re`**](https://github.com/deavers/lowlevel-re-and-exploitation) | 29-Tier RE RPG Academy, C++20 practice dojo, 200 games masterlist, auto-grader, ELF/PE internals, memory hooking | 🔴 **Tier SSS Demigod** |
 | 🧠 **Security Data Science & Local AI** | [**`ai-sec-triage-engine`**](https://github.com/deavers/ai-sec-triage-engine) | Anomaly clustering (`DBSCAN`), `LightGBM` malware triage, offline SLM (`Llama-3.2` / `Qwen-2.5` via `llama.cpp`) | 🔵 **Lv. 32 Analyst** |
 | 📡 **Hardware, Firmware & IoT** | [**`iot-hardware-arsenal`**](https://github.com/deavers/iot-hardware-arsenal) | Router/IoT firmware unpacking (`SquashFS`), UART/SPI dumping, `ESP32-S3`, `BLE GATT` telemetry & `nRF24` RF security | 🟢 **Lv. 22 Tinkerer** |
 | ⚔️ **Offensive Pentest & Network Sec** | [**`offensive-pentest-labs`**](https://github.com/deavers/offensive-pentest-labs) | Network traffic profiling (`Zeek` / `Wireshark`), Linux PrivEsc, Active Directory, OWASP Web & Atomic Adversary emulation | 🟢 **Lv. 20 Scout** |
@@ -70,7 +70,7 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| [**`Reverse-Engineering-Journey`**](https://github.com/deavers/Reverse-Engineering-Journey) | Documented reverse-engineering experiments & low-level binary analysis | `Ghidra` · `GDB` · `C/C++` |
+| [**`re-dojo`**](https://github.com/deavers/re-dojo) ([**Live Web RPG**](https://deavers.github.io/re-dojo/)) | Interactive Reverse Engineering & Offline Game Hacking RPG Academy (29 Tiers, 18 C++20 Labs, Top 200 Games, Auto-Grader) | `Cheat Engine` · `Ghidra` · `x64dbg` · `C++20` |
 | [**`L2C2-Study-Server`**](https://github.com/deavers/L2C2-Study-Server) | Minimal Lineage 2 Classic C2 login/game server emulator for OS & network protocol research | `C++` · `Sockets` |
 | [**`study-widgets`**](https://github.com/deavers/study-widgets) | Local-first desktop study widgets: Pomodoro, habits, books, schedule & weekly stats | `C++` · `Qt` |
 | [**`bonanza-clone`**](https://github.com/deavers/bonanza-clone) | Stealth platformer inspired by Bonanza Brothers written from scratch | `C++17` · `SDL2` |
