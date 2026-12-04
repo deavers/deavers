@@ -1,101 +1,10 @@
 <div align="center">
 
-# ⚡ Shynggys Sairankhan (@deavers) — Systems & Cybersecurity Engineer
+# Shynggys Sairankhan
 
-> *"Build from first principles. Inspect at the byte level. Automate with sovereign local AI."*
+**Systems & Security Engineering · Computer Science student at FEI VŠB-TUO (Ostrava, Czechia)**
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&pause=1200&color=CBA6F7&background=1E1E2E00&center=true&vCenter=true&width=640&lines=3rd-year+CS+%40+FEI+V%C5%A0B-TUO+%28Ostrava%2C+Czechia%29;DFIR+%26+Linux+Malware+Sandboxing+in+C%2B%2B20;Reverse+Engineering+%C2%B7+Local+AI+%C2%B7+Hardware+IoT" alt="intro" />
-
-</div>
-
-🎓 **BSc Computer Science (Informatika) @ FEI VŠB-TUO** (Ostrava, Czechia)  
-🔬 **Bachelor's Thesis:** *Linux Sandbox for Malware Analysis with Local AI & FFTE (`MITRE ATT&CK`)*  
-🛠️ **Primary Toolchain:** `C++20` • `Python 3.12` • `CMake` • `Linux Kernel (/proc, eBPF)` • `Ghidra` • `LightGBM` • `llama.cpp` • `Tauri 2.x / React 19` • `ESP32-S3`  
-📋 **Active Progression Tracker:** [**`QUEST_LOG.md` — Master Cybersecurity & Systems Engineering Quest Log**](./QUEST_LOG.md)
-
----
-
-## 🗺️ Master RPG Skill Tree & Repository Hub
-
-| Domain | Repository | Core Focus & Deliverables | Current Tier |
-| :--- | :--- | :--- | :---: |
-| 🛡️ **DFIR & Malware Sandboxing** | [**`fast-forensic-triage-extractor`**](https://github.com/deavers/fast-forensic-triage-extractor) | Cross-platform C++20 live-response triage, Linux `/proc` state diffing, ELF Shannon entropy, KVM sandbox telemetry | 🔵 **Lv. 35 Hunter** |
-| ⚙️ **Reverse Engineering & Game Hacking** | [**`re-dojo`**](https://github.com/deavers/re-dojo) ([Web](https://deavers.github.io/re-dojo/)) & [**`lowlevel-re`**](https://github.com/deavers/lowlevel-re-and-exploitation) | 29-Tier RE RPG Academy, C++20 practice dojo, 200 games masterlist, auto-grader, ELF/PE internals, memory hooking | 🔴 **Tier SSS Demigod** |
-| 🧠 **Security Data Science & Local AI** | [**`ai-sec-triage-engine`**](https://github.com/deavers/ai-sec-triage-engine) | Anomaly clustering (`DBSCAN`), `LightGBM` malware triage, offline SLM (`Llama-3.2` / `Qwen-2.5` via `llama.cpp`) | 🔵 **Lv. 32 Analyst** |
-| 📡 **Hardware, Firmware & IoT** | [**`iot-hardware-arsenal`**](https://github.com/deavers/iot-hardware-arsenal) | Router/IoT firmware unpacking (`SquashFS`), UART/SPI dumping, `ESP32-S3`, `BLE GATT` telemetry & `nRF24` RF security | 🟢 **Lv. 22 Tinkerer** |
-| ⚔️ **Offensive Pentest & Network Sec** | [**`offensive-pentest-labs`**](https://github.com/deavers/offensive-pentest-labs) | Network traffic profiling (`Zeek` / `Wireshark`), Linux PrivEsc, Active Directory, OWASP Web & Atomic Adversary emulation | 🟢 **Lv. 20 Scout** |
-| 🖥️ **Sovereign Desktop Systems** | **`deave-os` & `SITR`** | Local-first AI Second Brain (`Tauri 2.x` + `FastAPI`) & real-time C++20 camera/microphone access overlay monitor | 🔵 **Lv. 40 Architect** |
-
----
-
-## 🏆 Certifications & Credentials Roadmap (RPG Progression)
-
-### ✅ Completed (Lv. 1–15: Initiate Tier)
-- [x] **Cisco Networking Academy** — *Introduction to Cybersecurity*
-- [x] **National Cyber Security Training Academy (NCSTA)** — *Cyber Security 101*
-- [x] **CyberWarFare Labs (CW Labs)** — *Blue Team Fundamentals (`BTF`) & Certified Cyber Security Analyst (`C3SA`)*
-- [x] **IBM & UNDP** — *Cybersecurity Fundamentals & InfoSec*
-- [x] **EF SET** — *English Certificate*
-
-### 🎯 Active Quests (Lv. 16–35: Apprentice & Specialist Tier — 2026/2027)
-- [ ] **ISC2 CC** — *Certified in Cybersecurity* (Core Security Principles, Network & Access Controls)
-- [ ] **Microsoft SC-900** — *Security, Compliance, and Identity Fundamentals*
-- [ ] **CompTIA Security+ (SY0-701)** — *Industry-standard baseline certification*
-
-### ⚔️ Mid-Game Bosses (Lv. 36–65: Practitioner Tier — Hands-On Practical)
-- [ ] **BTL1 (Blue Team Level 1)** or **CCD (Certified CyberDefender)** — *24-hour practical DFIR, memory forensics, SIEM & threat hunting exam*
-- [ ] **HTB CPTS (Hack The Box Certified Penetration Testing Specialist)** — *Full-scope enterprise network & web penetration testing*
-- [ ] **HTB CDSA (Certified Defensive Security Analyst)** — *Advanced SOC incident detection & malware triage*
-
-### 👑 Endgame / God-Tier (Lv. 66–99: Senior Researcher Tier)
-- [ ] **OSCP (Offensive Security Certified Professional)** — *24-hour live exploitation exam*
-- [ ] **GIAC GREM (Reverse Engineering Malware)** — *In-depth assembly, unpacking & malware internals*
-- [ ] **OffSec OSED / OSRE** — *Exploit Development & Advanced Reverse Engineering*
-
----
-
-## 📚 Core Reading Progress Tracker
-
-- 📖 **Kyle Cucci (2024)** — *Evasive Malware: A Field Guide to Detecting, Analyzing, and Defeating Advanced Threats* (In Progress — BSc Thesis Core)
-- 📖 **Bruce Nikkel (2021)** — *Practical Linux Forensics: A Guide for Digital Investigators* (In Progress — FFTE Linux Engine)
-- 📖 **Dennis Andriesse (2018)** — *Practical Binary Analysis: Build Your Own Linux Tools for Binary Instrumentation, Analysis, and Disassembly* (In Progress)
-- 📖 **Joshua Saxe & Hillary Sanders (2018)** — *Malware Data Science: Attack Detection and Attribution* (In Progress — ZSU ML Pipeline)
-- 📖 **Randal E. Bryant & David R. O'Hallaron** — *Computer Systems: A Programmer's Perspective (CS:APP)*
-- 📖 **Michael Sikorski & Andrew Honig** — *Practical Malware Analysis*
-- 📖 **Aditya Gupta** — *The IoT Hacker's Handbook*
-
----
-
-## 🗂️ Additional Selected Projects
-
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| [**`re-dojo`**](https://github.com/deavers/re-dojo) ([**Live Web RPG**](https://deavers.github.io/re-dojo/)) | Interactive Reverse Engineering & Offline Game Hacking RPG Academy (29 Tiers, 18 C++20 Labs, Top 200 Games, Auto-Grader) | `Cheat Engine` · `Ghidra` · `x64dbg` · `C++20` |
-| [**`L2C2-Study-Server`**](https://github.com/deavers/L2C2-Study-Server) | Minimal Lineage 2 Classic C2 login/game server emulator for OS & network protocol research | `C++` · `Sockets` |
-| [**`study-widgets`**](https://github.com/deavers/study-widgets) | Local-first desktop study widgets: Pomodoro, habits, books, schedule & weekly stats | `C++` · `Qt` |
-| [**`bonanza-clone`**](https://github.com/deavers/bonanza-clone) | Stealth platformer inspired by Bonanza Brothers written from scratch | `C++17` · `SDL2` |
-| [**`Bulanci-Kitty`**](https://github.com/deavers/Bulanci-Kitty) | 2D top-down shooter with AI bots, weapons, HUD & records system (VŠB-TUO project) | `C` · `SDL2` |
-| [**`InvScan`**](https://github.com/deavers/InvScan) | Android inventory scanner app with Google ML Kit OCR & REST API backend | `Java` · `Laravel` · `MariaDB` |
-
----
-
-## 🧰 Toolbox & Environment
-
-<div align="center">
-<img src="https://skillicons.dev/icons?i=c,cpp,python,bash,linux,cmake,git,neovim,clion,qt&theme=dark" height="36"/>
-</div>
-
-<br/>
-
-- **Security & RE:** `Ghidra` · `GDB (pwndbg/gef)` · `Wireshark` · `Zeek` · `radare2` · `binwalk` · `AFL++` · `angr` · `CyberChef`
-- **Virtualization & Systems:** `QEMU/KVM` · `libvirt` · `Docker` · **EndeavourOS / CachyOS (KDE Wayland)** daily driver
-- **Spoken Languages:** Kazakh / Russian (Native) · Czech (B2) · English (B2)
-
----
-
-## 📫 Contact
-
-<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&pause=1200&color=CBA6F7&background=1E1E2E00&center=true&vCenter=true&width=640&lines=DFIR+%26+Linux+malware+analysis+in+C%2B%2B20;Reverse+engineering+%C2%B7+local+AI+%C2%B7+embedded+%2F+IoT;Local-first+software+with+no+cloud" alt="DFIR and Linux malware analysis in C++20 · Reverse engineering, local AI, embedded and IoT · Local-first software with no cloud" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-1e1e2e?style=flat-square&logo=linkedin&logoColor=89b4fa)](https://www.linkedin.com/in/shynggys-sairankhan/)
 [![Email](https://img.shields.io/badge/Email-1e1e2e?style=flat-square&logo=gmail&logoColor=fab387)](mailto:deeverisl@gmail.com)
@@ -103,4 +12,74 @@
 
 </div>
 
-> *All security testing, malware analysis, and reverse-engineering research is conducted strictly within isolated, legal, and authorized laboratory, CTF, or academic environments.*
+---
+
+## About
+
+- 🎓 3rd-year BSc in Computer Science (Informatika), cyber security specialisation, at **FEI VŠB – Technical University of Ostrava**.
+- 🔬 Bachelor's thesis: *A Linux sandbox for malware analysis with local AI*, built on my C++20 triage tool [FFTE](https://github.com/deavers/fast-forensic-triage-extractor) and mapped to MITRE ATT&CK.
+- 🛡️ Focus: digital forensics and incident response, Linux internals, reverse engineering, security data science.
+- 🧩 I prefer building from first principles and keeping data local: most of my tools run fully offline.
+
+## Featured projects
+
+| Project | What it is | Stack |
+| :--- | :--- | :--- |
+| [**fast-forensic-triage-extractor**](https://github.com/deavers/fast-forensic-triage-extractor) | Cross-platform live-response triage collector (Windows WinAPI / Linux `/proc`) with a self-registering plugin architecture. Core of my thesis. | `C++20` · `CMake` |
+| [**zbk-mirai-c2-analysis**](https://github.com/deavers/zbk-mirai-c2-analysis) · [docs](https://deavers.github.io/zbk-mirai-c2-analysis/) | Reverse engineering and network monitoring of Mirai's C2 traffic in an isolated lab. University project (ZBK, FEI VŠB-TUO), documentation in Czech: *Reverzní analýza a monitorování síťové komunikace C2 Linuxového malwaru (Mirai)*. | `Ghidra` · `Wireshark` · `Suricata` · `QEMU/KVM` |
+| [**re-dojo**](https://github.com/deavers/re-dojo) · [web](https://deavers.github.io/re-dojo/) | Self-study reverse-engineering curriculum: graded C++20 labs and crackmes, an artifact auto-grader and a web app to track progress. | `C++20` · `Python` · `Ghidra` · `x64dbg` |
+| **dNest & Deave Trace** *(private)* | Two local-first Android apps: screen time, sleep and phone protection with an encrypted on-device database; handwritten stylus notes with stroke-level replay. | `Kotlin` · `SQLCipher` · `Health Connect` |
+| [**study-widgets**](https://github.com/deavers/study-widgets) | Desktop study widgets: Pomodoro with subject tracking, habits, books, schedule and weekly stats. No cloud. | `C++` · `Qt` |
+| [**L2C2-Study-Server**](https://github.com/deavers/L2C2-Study-Server) | Minimal login/game server emulator for studying a binary network protocol. | `C++` · `Sockets` |
+| [**bonanza-clone**](https://github.com/deavers/bonanza-clone) | Stealth platformer written from scratch (code only, no original assets). | `C++17` · `SDL2` |
+
+### University and college work
+
+| Project | What it is | Stack |
+| :--- | :--- | :--- |
+| [**Bulanci-Kitty**](https://github.com/deavers/Bulanci-Kitty) | 2D top-down shooter with AI bots, weapons, HUD and records (VŠB-TUO). | `C` · `SDL2` |
+| [**University_Projects**](https://github.com/deavers/University_Projects) | VŠB-TUO coursework by semester: a Qt digital-forensics tool, a Django OSINT map platform, scripting labs. | `C++` · `Qt` · `Python` · `Django` |
+| [**InvScan**](https://github.com/deavers/InvScan) + [**BaseInvScan**](https://github.com/deavers/BaseInvScan) | Android inventory scanner with ML Kit OCR and a Laravel REST backend (diploma project, 2022). | `Java` · `Laravel` · `MariaDB` |
+| [**RScan**](https://github.com/deavers/RScan) | Real-time object recognition on Android (college project). | `Kotlin` · `TensorFlow Lite` · `CameraX` |
+
+### In progress
+
+- **AI-assisted malware triage** *(private)*: anomaly clustering (DBSCAN), LightGBM classification and offline incident reports from a small local LLM via `llama.cpp`.
+- Lab notebooks being set up: [low-level RE & exploitation](https://github.com/deavers/lowlevel-re-and-exploitation) · [IoT & hardware security](https://github.com/deavers/iot-hardware-arsenal) · [offensive security labs](https://github.com/deavers/offensive-pentest-labs).
+
+## Certifications
+
+**Completed**
+- Cisco Networking Academy: *Introduction to Cybersecurity*
+- CyberWarFare Labs: *Blue Team Fundamentals (BTF)*, *Certified Cyber Security Analyst (C3SA)*
+- IBM & UNDP: *Cybersecurity Fundamentals*
+- NCSTA: *Cyber Security 101*
+- EF SET: *English Certificate*
+
+**Preparing for (2026–2027):** ISC2 CC · Microsoft SC-900 · CompTIA Security+ (SY0-701)
+
+**Next:** BTL1 or CyberDefenders CCD · HTB CPTS / CDSA · OSCP · GIAC GREM
+
+## Currently reading
+
+- Kyle Cucci, *Evasive Malware* (2024)
+- Bruce Nikkel, *Practical Linux Forensics* (2021)
+- Dennis Andriesse, *Practical Binary Analysis* (2018)
+- Joshua Saxe & Hillary Sanders, *Malware Data Science* (2018)
+
+## Toolbox
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=c,cpp,python,kotlin,bash,linux,cmake,git,neovim,qt&theme=dark" height="36" alt="C, C++, Python, Kotlin, Bash, Linux, CMake, Git, Neovim, Qt" />
+</div>
+
+<br/>
+
+- **Security & RE:** Ghidra · GDB (pwndbg/gef) · radare2 · x64dbg · Wireshark · Zeek · binwalk · AFL++ · angr
+- **Systems:** QEMU/KVM · libvirt · Docker · EndeavourOS / CachyOS (KDE Wayland) as a daily driver
+- **Data & AI:** scikit-learn · LightGBM · llama.cpp
+- **Languages spoken:** Kazakh and Russian (native) · Czech (B2) · English (B2)
+
+---
+
+<sub>All malware analysis, reverse engineering and security testing is done only in isolated, legal and authorised lab, CTF or academic environments.</sub>
