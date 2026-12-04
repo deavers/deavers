@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Shynggys Sairankhan · Security engineering student · DFIR · Reverse engineering · Linux internals" />
+<a href="https://github.com/deavers"><img src="assets/banner.svg" width="100%" alt="Shynggys Sairankhan · Security engineering student · DFIR · Reverse engineering · Linux internals" /></a>
 
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-1e1e2e?style=for-the-badge&logo=linkedin&logoColor=89b4fa)](https://www.linkedin.com/in/shynggys-sairankhan/)
 [![Email](https://img.shields.io/badge/Email-1e1e2e?style=for-the-badge&logo=gmail&logoColor=fab387)](mailto:deeverisl@gmail.com)
-[![FEI VŠB-TUO](https://img.shields.io/badge/FEI%20V%C5%A0B--TUO-1e1e2e?style=for-the-badge&logo=academia&logoColor=cba6f7)](https://www.fei.vsb.cz/en)
+[![FEI VŠB-TUO](assets/badge-vsb.svg)](https://www.fei.vsb.cz/en)
 [![Ostrava, Czechia](https://img.shields.io/badge/Ostrava%2C%20Czechia-1e1e2e?style=for-the-badge&logo=googlemaps&logoColor=a6e3a1)](https://www.google.com/maps/place/Ostrava)
 
 </div>
@@ -15,12 +15,14 @@
 
 I'm a third-year computer science student at FEI VŠB – Technical University of Ostrava, specialising in cyber security. I work where systems and security meet: collecting forensic evidence from live Linux and Windows hosts, taking binaries apart, and turning raw telemetry into something an analyst can act on. I prefer building tools from first principles, and most of what I make runs fully offline.
 
-| | |
-| :-- | :-- |
-| 🎓 **Studying** | BSc Computer Science (Informatika), cyber security · FEI VŠB-TUO · 3rd year |
-| 🔬 **Thesis** | A Linux sandbox for malware analysis with local AI, built on my triage tool FFTE and mapped to MITRE ATT&CK |
-| 🛡️ **Focus** | Digital forensics & incident response · malware analysis · reverse engineering · Linux internals |
-| 🗣️ **Languages** | Kazakh, Russian (native) · Czech (B2) · English (B2) |
+<table>
+<tr><td>🎓 <b>Studying</b></td><td>BSc Computer Science (Informatika), cyber security · FEI VŠB-TUO · 3rd year</td></tr>
+<tr><td>🔬 <b>Thesis</b></td><td>A Linux sandbox for malware analysis with local AI, built on my triage tool FFTE and mapped to MITRE ATT&amp;CK</td></tr>
+<tr><td>🛡️ <b>Focus</b></td><td>Digital forensics &amp; incident response · malware analysis · reverse engineering · Linux internals</td></tr>
+<tr><td>🗣️ <b>Languages</b></td><td>Kazakh, Russian (native) · Czech (B2) · English (B2)</td></tr>
+</table>
+
+<a id="featured-work"></a>
 
 ## 🚀 Featured work
 
@@ -28,7 +30,7 @@ I'm a third-year computer science student at FEI VŠB – Technical University o
   <a href="https://github.com/deavers/fast-forensic-triage-extractor"><img src="assets/card-ffte.svg" width="49%" alt="FFTE: live-response triage for Linux and Windows hosts" /></a>
   <a href="https://github.com/deavers/zbk-mirai-c2-analysis"><img src="assets/card-mirai.svg" width="49%" alt="Mirai C2 analysis: reverse engineering and network monitoring of Mirai C2 traffic" /></a>
   <a href="https://github.com/deavers/re-dojo"><img src="assets/card-redojo.svg" width="49%" alt="RE:DOJO: a self-study reverse-engineering curriculum" /></a>
-  <img src="assets/card-deave.svg" width="49%" alt="dNest and Deave Trace: two local-first Android apps (private)" />
+  <a href="#featured-work"><img src="assets/card-deave.svg" width="49%" alt="dNest and Deave Trace: two local-first Android apps (private)" /></a>
 </p>
 
 <p align="center">
@@ -68,21 +70,16 @@ Anomaly clustering and malware classification (DBSCAN, LightGBM), and offline in
 ## 🧰 Toolbox
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,kotlin,java,bash,linux,arch,cmake,qt,docker,git,neovim&theme=dark&perline=13" alt="C, C++, Python, Kotlin, Java, Bash, Linux, Arch Linux, CMake, Qt, Docker, Git, Neovim" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,kotlin,java,bash,linux,arch,cmake,qt&theme=dark&perline=10" alt="C, C++, Python, Kotlin, Java, Bash, Linux, Arch Linux, CMake, Qt" />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Ghidra-1e1e2e?style=for-the-badge" alt="Ghidra" />
+  <img src="https://img.shields.io/badge/IDA%20Pro-1e1e2e?style=for-the-badge" alt="IDA Pro" />
   <img src="https://img.shields.io/badge/x64dbg-1e1e2e?style=for-the-badge" alt="x64dbg" />
   <img src="https://img.shields.io/badge/GDB%20·%20pwndbg-1e1e2e?style=for-the-badge" alt="GDB, pwndbg" />
-  <img src="https://img.shields.io/badge/radare2-1e1e2e?style=for-the-badge" alt="radare2" />
   <img src="https://img.shields.io/badge/Wireshark-1e1e2e?style=for-the-badge&logo=wireshark&logoColor=89b4fa" alt="Wireshark" />
-  <img src="https://img.shields.io/badge/Zeek-1e1e2e?style=for-the-badge" alt="Zeek" />
-  <img src="https://img.shields.io/badge/Suricata-1e1e2e?style=for-the-badge" alt="Suricata" />
   <img src="https://img.shields.io/badge/QEMU%20%2F%20KVM-1e1e2e?style=for-the-badge&logo=qemu&logoColor=fab387" alt="QEMU/KVM" />
-  <img src="https://img.shields.io/badge/AFL%2B%2B-1e1e2e?style=for-the-badge" alt="AFL++" />
-  <img src="https://img.shields.io/badge/angr-1e1e2e?style=for-the-badge" alt="angr" />
-  <img src="https://img.shields.io/badge/LightGBM-1e1e2e?style=for-the-badge" alt="LightGBM" />
   <img src="https://img.shields.io/badge/llama.cpp-1e1e2e?style=for-the-badge" alt="llama.cpp" />
   <img src="https://img.shields.io/badge/ESP32--S3-1e1e2e?style=for-the-badge&logo=espressif&logoColor=f38ba8" alt="ESP32-S3" />
 </p>
