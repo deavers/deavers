@@ -124,7 +124,7 @@ Anomaly clustering and malware classification (DBSCAN, LightGBM), and offline in
 | [L2C2-Study-Server](https://github.com/deavers/L2C2-Study-Server) | Minimal login/game server emulator for studying a binary network protocol | C++ · sockets |
 | [bonanza-clone](https://github.com/deavers/bonanza-clone) | Stealth platformer written from scratch (code only, no original assets) | C++17 · SDL2 |
 | [Bulanci-Kitty](https://github.com/deavers/Bulanci-Kitty) | 2D top-down shooter with AI bots, weapons, HUD and records · VŠB-TUO course project | C · SDL2 |
-| [University_Projects](https://github.com/deavers/University_Projects) | VŠB-TUO coursework: a Qt digital-forensics tool, a Django OSINT map platform, scripting labs | C++ · Qt · Python · Django |
+| [University_Projects](https://github.com/deavers/University_Projects) | VŠB-TUO coursework: an OpenGL rendering engine (lighting, textures, stencil picking, Bézier paths), a malware-sandbox case management system (DAO, Unit of Work, Identity Map), a Qt OSINT dashboard, a Django OSINT map platform, scripting labs | C++ · OpenGL · Java · Qt · Python · Django |
 | [InvScan](https://github.com/deavers/InvScan) · [BaseInvScan](https://github.com/deavers/BaseInvScan) | Android inventory scanner with ML Kit OCR and a Laravel REST backend · diploma project, 2022 | Java · Laravel · MariaDB |
 | [RScan](https://github.com/deavers/RScan) | Real-time object recognition on Android · college project | Kotlin · TensorFlow Lite |
 
